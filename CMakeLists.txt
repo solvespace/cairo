@@ -8,7 +8,7 @@ include(CheckInline)
 include(CheckIncludeFile)
 
 # Versioning
-file(READ cairo-version.h cairo_version_h)
+file(READ src/cairo-version.h cairo_version_h)
 string(REGEX REPLACE ".*#define CAIRO_VERSION_MAJOR ([0-9]+)\n.*" "\\1"
                      CAIRO_VERSION_MAJOR ${cairo_version_h})
 string(REGEX REPLACE ".*#define CAIRO_VERSION_MINOR ([0-9]+)\n.*" "\\1"
